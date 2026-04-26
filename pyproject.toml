@@ -67,3 +67,6 @@ Issues = "https://github.com/arrow-py/arrow/issues"
 
 [tool.flit.module]
 name = "arrow"
+
+[tool.coverage.run]
+branch = true
